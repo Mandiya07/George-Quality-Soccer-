@@ -1,0 +1,6 @@
+{
+  "name": "George Quality Soccer",
+  "description": "A modern, professional football academy website for George Quality Soccer (GQS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
